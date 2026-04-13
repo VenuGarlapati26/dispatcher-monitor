@@ -1,0 +1,12 @@
+version: "3.8"
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8003:8003"
+  frontend:
+    build: ./frontend
+    ports:
+      - "3002:80"
+    depends_on:
+      - backend
